@@ -1,5 +1,393 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
+  "seen": [
+    "Smile",
+    "Smile 2",
+    "Widow's Bay",
+    "Cape Fear",
+    "Carrie",
+    "Crystal Lake",
+    "The Thing",
+    "Monster",
+    "Servant",
+    "Trap",
+    "The First Omen",
+    "The Recruit",
+    "The Thursday Murder Club",
+    "The Day of the Jackal",
+    "The Walking Dead",
+    "Mayfair Witches",
+    "Anne Rice's Mayfair Witches",
+    "Poker Face",
+    "Disclosure Day"
+  ],
+  "movies": [
+    {
+      "n": "A Deadly Affair: The Pamela Smart Story",
+      "s": "NF",
+      "who": "B",
+      "l": "Wed, Dec 16",
+      "note": "True-crime documentary. Reminder not confirmed.",
+      "desc": "True crime documentary on the Pamela Smart case, the New Hampshire teacher convicted in her husband's murder."
+    },
+    {
+      "n": "In a Holidaze",
+      "s": "NF",
+      "who": "B",
+      "l": "Coming soon",
+      "note": "Reminder set on Teresa's profile.",
+      "desc": "Christmas film starring Maddie Ziegler, caught in a time loop that keeps repeating the same holiday week."
+    },
+    {
+      "n": "Cliff Booth",
+      "s": "NF",
+      "who": "B",
+      "l": "Coming soon",
+      "note": "Reminder set on Teresa's profile.",
+      "desc": "David Fincher's film The Further Mis-Adventures of Cliff Booth, with Brad Pitt, a follow-up to Once Upon a Time in Hollywood."
+    },
+    {
+      "n": "Bad Day",
+      "s": "NF",
+      "who": "B",
+      "l": "Coming soon",
+      "note": "Reminder set on Teresa's profile.",
+      "desc": "Action comedy starring Cameron Diaz, in which everything goes wrong."
+    },
+    {
+      "n": "The Siege of Jadotville",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "True story of Irish UN peacekeepers surrounded and outnumbered in the Congo in 1961."
+    },
+    {
+      "n": "All Good Things",
+      "s": "PV",
+      "who": "B",
+      "desc": "Crime drama with Ryan Gosling and Kirsten Dunst, based on the real Robert Durst case."
+    },
+    {
+      "n": "Strangerland",
+      "s": "PV",
+      "who": "B",
+      "desc": "Nicole Kidman and Joseph Fiennes. Two teens vanish from a remote Australian outback town."
+    },
+    {
+      "n": "Serenity",
+      "s": "PV",
+      "who": "B",
+      "desc": "Thriller. Matthew McConaughey plays a fishing boat captain whose ex-wife asks him to kill her husband."
+    },
+    {
+      "n": "The Return",
+      "s": "PV",
+      "who": "D",
+      "desc": "2020 horror and sci-fi. After his father dies, a college student returns to the family home to settle the estate and starts to notice unsettling things."
+    },
+    {
+      "n": "Marlowe",
+      "s": "PV",
+      "who": "B",
+      "desc": "Liam Neeson plays Philip Marlowe, a private detective in 1930s Los Angeles."
+    },
+    {
+      "n": "The Visitor",
+      "s": "PV",
+      "who": "D",
+      "desc": "2022 horror. Robert and his wife Maia move into her childhood home, where he finds an old portrait of a man who looks just like him, called only 'The Visitor'."
+    },
+    {
+      "n": "Memory",
+      "s": "PV",
+      "who": "B",
+      "desc": "Liam Neeson plays a hitman with Alzheimer's who will not kill a child."
+    },
+    {
+      "n": "Chickfight",
+      "s": "PV",
+      "who": "B",
+      "desc": "2020 action comedy with Malin Akerman. Anna Wyncomb joins an underground all-female fight club to turn her life around. Rated R."
+    },
+    {
+      "n": "The Hunt",
+      "s": "PV",
+      "who": "D",
+      "desc": "Horror satire. People wake up in a field and find they are being hunted for sport."
+    },
+    {
+      "n": "Summer Camp",
+      "s": "PV",
+      "who": "B",
+      "desc": "2024 comedy. Three best friends from sleepaway camp have drifted apart over the years. Heartwarming and nostalgic. PG-13."
+    },
+    {
+      "n": "The Black String",
+      "s": "PV",
+      "who": "D",
+      "desc": "2021 psychological horror. After a one-night stand, Jonathan (Frankie Muniz) falls ill and believes he is the victim of something sinister. Rated R."
+    },
+    {
+      "n": "The Child Remains",
+      "s": "PV",
+      "who": "B",
+      "desc": "Horror. A couple at a remote inn find a dark history there."
+    },
+    {
+      "n": "A Savannah Haunting",
+      "s": "PV",
+      "who": "T",
+      "desc": "Horror. A family moves into a Savannah house with a haunted past."
+    },
+    {
+      "n": "Lansky",
+      "s": "PV",
+      "who": "D",
+      "desc": "Harvey Keitel plays aging mobster Meyer Lansky telling his story to a writer."
+    },
+    {
+      "n": "Space Cadet",
+      "s": "PV",
+      "who": "T",
+      "desc": "Comedy. Emma Roberts plays a bartender who talks her way into astronaut training."
+    },
+    {
+      "n": "Upgraded",
+      "s": "PV",
+      "who": "T",
+      "desc": "Romcom. Camila Mendes plays an intern who gets mistaken for someone important on a work trip."
+    },
+    {
+      "n": "What We Did on Our Holiday",
+      "s": "PV",
+      "who": "T",
+      "desc": "British comedy-drama. A family trip to Scotland for a birthday goes wrong. With David Tennant."
+    },
+    {
+      "n": "I Want You Back",
+      "s": "PV",
+      "who": "T",
+      "desc": "Romcom. Charlie Day and Jenny Slate team up to break up their exes' new relationships."
+    },
+    {
+      "n": "Accidental Family",
+      "s": "PV",
+      "who": "T",
+      "desc": "2023 romcom. A shy, lonely genealogist finds what looks like the perfect family and love, but they mistakenly think she is a long-lost relative."
+    }
+  ],
+  "series": [
+    {
+      "n": "Trinity",
+      "s": "NF",
+      "who": "D",
+      "l": "Tue, Dec 1",
+      "note": "7-episode thriller. Netflix reminder set.",
+      "desc": "Political thriller from the creator of Bodyguard, with Richard Madden and Gugu Mbatha-Raw, about a nuclear crisis. Seven episodes."
+    },
+    {
+      "n": "World War II: Behind Enemy Lines",
+      "s": "NF",
+      "who": "D",
+      "l": "Wed, Dec 2",
+      "note": "4-episode documentary narrated by Josh Brolin. Netflix reminder set.",
+      "desc": "World War II documentary series about missions behind enemy lines."
+    },
+    {
+      "n": "The Murder of JonBenét Ramsey",
+      "s": "NF",
+      "who": "B",
+      "l": "Coming soon",
+      "note": "Reminder set on Teresa's profile.",
+      "desc": "Drama series about the 1996 murder of JonBenét Ramsey, starring Melissa McCarthy and Clive Owen."
+    },
+    {
+      "n": "The Gentlemen",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "note": "Series. On both profiles.",
+      "desc": "Guy Ritchie series: an English aristocrat inherits a country estate and finds it sits on top of a huge marijuana empire."
+    },
+    {
+      "n": "Unbelievable",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Limited series based on a true story: a teen's rape report is disbelieved while two detectives chase a serial rapist."
+    },
+    {
+      "n": "From",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Families trapped in a town that no one can leave face creatures that come out at night."
+    },
+    {
+      "n": "The Diplomat",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "A career diplomat, played by Keri Russell, is pulled into an international crisis as the new US ambassador to the UK."
+    },
+    {
+      "n": "East of Eden",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Adaptation of John Steinbeck's novel about two families in California."
+    },
+    {
+      "n": "The Body",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Supernatural psychodrama about teens at a Catholic school caught up in a wave of mass hysteria."
+    },
+    {
+      "n": "Leanne",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Sitcom starring comedian Leanne Morgan as a Tennessee wife and grandmother."
+    },
+    {
+      "n": "Black Rabbit",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "Limited series with Jude Law and Jason Bateman as brothers whose New York restaurant is dragged into trouble with dangerous people."
+    },
+    {
+      "n": "The Following",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "An FBI agent, played by Kevin Bacon, hunts a charismatic serial killer and his cult of followers."
+    },
+    {
+      "n": "The Night Agent",
+      "s": "NF",
+      "who": "B",
+      "l": "On My List",
+      "desc": "A low-level FBI agent staffs a basement phone that never rings, until the night it does."
+    },
+    {
+      "n": "The Blacklist",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "A wanted criminal, Raymond Reddington, surrenders to the FBI and offers to help catch other criminals, but only if he works with a young profiler."
+    },
+    {
+      "n": "Breaking Bad",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "A high school chemistry teacher turns to making meth after a terminal cancer diagnosis."
+    },
+    {
+      "n": "The Witcher",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "Monster hunter Geralt of Rivia tries to survive a world where people are often more dangerous than beasts."
+    },
+    {
+      "n": "Zero Day",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "Political thriller in which Robert De Niro, a former president, leads a commission investigating a massive cyberattack."
+    },
+    {
+      "n": "Alexander: The Making of a God",
+      "s": "NF",
+      "who": "D",
+      "l": "On My List",
+      "desc": "Docudrama series on the rise of Alexander the Great."
+    },
+    {
+      "n": "The Night Manager",
+      "s": "PV",
+      "who": "B",
+      "note": "Season 2 is out.",
+      "desc": "Spy thriller. Former soldier Jonathan Pine (Tom Hiddleston) works his way into an arms dealer's inner circle. Season 2 is out."
+    },
+    {
+      "n": "The Terminal List",
+      "s": "PV",
+      "who": "B",
+      "note": "Season 2 is out.",
+      "desc": "Navy SEAL James Reece (Chris Pratt) hunts for who is behind the ambush that killed his platoon. Season 2 is out."
+    },
+    {
+      "n": "Lazarus",
+      "s": "PV",
+      "who": "B",
+      "desc": "Harlan Coben thriller. A psychiatrist (Sam Claflin) starts seeing strange visions after his father's death."
+    },
+    {
+      "n": "Three Pines",
+      "s": "PV",
+      "who": "B",
+      "desc": "Chief Inspector Armand Gamache (Alfred Molina) investigates murders in a quiet Quebec village."
+    },
+    {
+      "n": "Absentia",
+      "s": "PV",
+      "who": "B",
+      "desc": "FBI agent Emily Byrne disappears while hunting a serial killer and is declared dead. Three seasons."
+    },
+    {
+      "n": "Tell Me Your Secrets",
+      "s": "PV",
+      "who": "B",
+      "desc": "Swampy thriller with Lily Rabe, Hamish Linklater and Amy Brenneman about people with dark secrets."
+    },
+    {
+      "n": "The Kettering Incident",
+      "s": "PV",
+      "who": "B",
+      "desc": "Australian mystery. A doctor returns to a Tasmanian town to find out what happened to her missing friend."
+    },
+    {
+      "n": "The ABC Murders",
+      "s": "PV",
+      "who": "B",
+      "desc": "Agatha Christie mystery. John Malkovich plays Hercule Poirot chasing a killer who works through the alphabet."
+    },
+    {
+      "n": "Outer Range",
+      "s": "PV",
+      "who": "D",
+      "desc": "Josh Brolin plays a Wyoming rancher who finds a mysterious void on his land."
+    },
+    {
+      "n": "The Lost Flowers of Alice Hart",
+      "s": "PV",
+      "who": "T",
+      "desc": "Australian drama. After a family tragedy, Alice goes to live with her grandmother on a flower farm."
+    },
+    {
+      "n": "The Lake",
+      "s": "PV",
+      "who": "T",
+      "desc": "Canadian comedy. A man goes to a lake town to find his biological family."
+    },
+    {
+      "n": "Modern Love",
+      "s": "PV",
+      "who": "T",
+      "desc": "Anthology of romantic stories based on the New York Times column."
+    },
+    {
+      "n": "The Collection",
+      "s": "PV",
+      "who": "T",
+      "desc": "Drama set in 1947 Paris, where a family rebuilds its fashion house after the war."
+    }
+  ],
   "shows": [
     {
       "d": "2026-11-21",
@@ -605,169 +993,6 @@
       "desc": "A young couple inherits a country estate and discovers it is full of ghosts that only one of them can see and hear."
     }
   ],
-  "netflix": [
-    {
-      "l": "Tue, Dec 1",
-      "n": "Trinity",
-      "note": "7-episode thriller. Netflix reminder set.",
-      "who": "D",
-      "desc": "Political thriller from the creator of Bodyguard, with Richard Madden and Gugu Mbatha-Raw, about a nuclear crisis. Seven episodes."
-    },
-    {
-      "l": "Wed, Dec 2",
-      "n": "World War II: Behind Enemy Lines",
-      "note": "4-episode documentary narrated by Josh Brolin. Netflix reminder set.",
-      "who": "D",
-      "desc": "World War II documentary series about missions behind enemy lines."
-    },
-    {
-      "l": "Wed, Dec 16",
-      "n": "A Deadly Affair: The Pamela Smart Story",
-      "note": "True-crime documentary. Reminder not confirmed.",
-      "who": "B",
-      "desc": "True crime documentary on the Pamela Smart case, the New Hampshire teacher convicted in her husband's murder."
-    },
-    {
-      "l": "Coming soon",
-      "n": "The Murder of JonBenét Ramsey",
-      "note": "Reminder set on Teresa's profile.",
-      "who": "B",
-      "desc": "Drama series about the 1996 murder of JonBenét Ramsey, starring Melissa McCarthy and Clive Owen."
-    },
-    {
-      "l": "Coming soon",
-      "n": "In a Holidaze",
-      "note": "Reminder set on Teresa's profile.",
-      "who": "B",
-      "desc": "Christmas film starring Maddie Ziegler, caught in a time loop that keeps repeating the same holiday week."
-    },
-    {
-      "l": "Coming soon",
-      "n": "Cliff Booth",
-      "note": "Reminder set on Teresa's profile.",
-      "who": "B",
-      "desc": "David Fincher's film The Further Mis-Adventures of Cliff Booth, with Brad Pitt, a follow-up to Once Upon a Time in Hollywood."
-    },
-    {
-      "l": "Coming soon",
-      "n": "Bad Day",
-      "note": "Reminder set on Teresa's profile.",
-      "who": "B",
-      "desc": "Action comedy starring Cameron Diaz, in which everything goes wrong."
-    },
-    {
-      "l": "On My List",
-      "n": "The Gentlemen",
-      "note": "Series. On both profiles.",
-      "who": "B",
-      "desc": "Guy Ritchie series: an English aristocrat inherits a country estate and finds it sits on top of a huge marijuana empire."
-    },
-    {
-      "l": "On My List",
-      "n": "Unbelievable",
-      "note": "Series",
-      "who": "B",
-      "desc": "Limited series based on a true story: a teen's rape report is disbelieved while two detectives chase a serial rapist."
-    },
-    {
-      "l": "On My List",
-      "n": "From",
-      "note": "Series",
-      "who": "B",
-      "desc": "Families trapped in a town that no one can leave face creatures that come out at night."
-    },
-    {
-      "l": "On My List",
-      "n": "The Diplomat",
-      "note": "Series",
-      "who": "B",
-      "desc": "A career diplomat, played by Keri Russell, is pulled into an international crisis as the new US ambassador to the UK."
-    },
-    {
-      "l": "On My List",
-      "n": "East of Eden",
-      "note": "Series",
-      "who": "B",
-      "desc": "Adaptation of John Steinbeck's novel about two families in California."
-    },
-    {
-      "l": "On My List",
-      "n": "The Body",
-      "note": "Series",
-      "who": "B",
-      "desc": "Supernatural psychodrama about teens at a Catholic school caught up in a wave of mass hysteria."
-    },
-    {
-      "l": "On My List",
-      "n": "Leanne",
-      "note": "Series",
-      "who": "B",
-      "desc": "Sitcom starring comedian Leanne Morgan as a Tennessee wife and grandmother."
-    },
-    {
-      "l": "On My List",
-      "n": "Black Rabbit",
-      "note": "Series",
-      "who": "B",
-      "desc": "Limited series with Jude Law and Jason Bateman as brothers whose New York restaurant is dragged into trouble with dangerous people."
-    },
-    {
-      "l": "On My List",
-      "n": "The Following",
-      "note": "Series",
-      "who": "B",
-      "desc": "An FBI agent, played by Kevin Bacon, hunts a charismatic serial killer and his cult of followers."
-    },
-    {
-      "l": "On My List",
-      "n": "The Night Agent",
-      "note": "Series",
-      "who": "B",
-      "desc": "A low-level FBI agent staffs a basement phone that never rings, until the night it does."
-    },
-    {
-      "l": "On My List",
-      "n": "The Siege of Jadotville",
-      "note": "Movie",
-      "who": "D",
-      "desc": "True story of Irish UN peacekeepers surrounded and outnumbered in the Congo in 1961."
-    },
-    {
-      "l": "On My List",
-      "n": "The Blacklist",
-      "note": "Series",
-      "who": "D",
-      "desc": "A wanted criminal, Raymond Reddington, surrenders to the FBI and offers to help catch other criminals, but only if he works with a young profiler."
-    },
-    {
-      "l": "On My List",
-      "n": "Breaking Bad",
-      "note": "Series",
-      "who": "D",
-      "desc": "A high school chemistry teacher turns to making meth after a terminal cancer diagnosis."
-    },
-    {
-      "l": "On My List",
-      "n": "The Witcher",
-      "note": "Series",
-      "who": "D",
-      "desc": "Monster hunter Geralt of Rivia tries to survive a world where people are often more dangerous than beasts."
-    },
-    {
-      "l": "On My List",
-      "n": "Zero Day",
-      "note": "Series",
-      "who": "D",
-      "desc": "Political thriller in which Robert De Niro, a former president, leads a commission investigating a massive cyberattack."
-    },
-    {
-      "l": "On My List",
-      "n": "Alexander: The Making of a God",
-      "note": "Docudrama",
-      "who": "D",
-      "desc": "Docudrama series on the rise of Alexander the Great."
-    }
-  ],
   "news": [
     {
       "d": "Oct 30, 2026",
@@ -838,232 +1063,6 @@
       "s": "PK",
       "h": "Renewed for Season 2, no premiere date yet",
       "t": "Peacock renewed The Five-Star Weekend for a second season, reported Aug 5. Season 1 ran 8 episodes and ended July 9. No premiere date has been announced. It is on your list."
-    }
-  ],
-  "prime": [
-    {
-      "l": "Series",
-      "n": "The Night Manager",
-      "note": "Season 2 is out.",
-      "who": "B",
-      "desc": "Spy thriller. Former soldier Jonathan Pine (Tom Hiddleston) works his way into an arms dealer's inner circle. Season 2 is out."
-    },
-    {
-      "l": "Series",
-      "n": "The Terminal List",
-      "note": "Season 2 is out.",
-      "who": "B",
-      "desc": "Navy SEAL James Reece (Chris Pratt) hunts for who is behind the ambush that killed his platoon. Season 2 is out."
-    },
-    {
-      "l": "Series",
-      "n": "Lazarus",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Harlan Coben thriller. A psychiatrist (Sam Claflin) starts seeing strange visions after his father's death."
-    },
-    {
-      "l": "Series",
-      "n": "Three Pines",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Chief Inspector Armand Gamache (Alfred Molina) investigates murders in a quiet Quebec village."
-    },
-    {
-      "l": "Series",
-      "n": "Absentia",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "FBI agent Emily Byrne disappears while hunting a serial killer and is declared dead. Three seasons."
-    },
-    {
-      "l": "Series",
-      "n": "Tell Me Your Secrets",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Swampy thriller with Lily Rabe, Hamish Linklater and Amy Brenneman about people with dark secrets."
-    },
-    {
-      "l": "Series",
-      "n": "The Kettering Incident",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Australian mystery. A doctor returns to a Tasmanian town to find out what happened to her missing friend."
-    },
-    {
-      "l": "Series",
-      "n": "The ABC Murders",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Agatha Christie mystery. John Malkovich plays Hercule Poirot chasing a killer who works through the alphabet."
-    },
-    {
-      "l": "Series",
-      "n": "Outer Range",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "Josh Brolin plays a Wyoming rancher who finds a mysterious void on his land."
-    },
-    {
-      "l": "Series",
-      "n": "The Lost Flowers of Alice Hart",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Australian drama. After a family tragedy, Alice goes to live with her grandmother on a flower farm."
-    },
-    {
-      "l": "Series",
-      "n": "The Lake",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Canadian comedy. A man goes to a lake town to find his biological family."
-    },
-    {
-      "l": "Series",
-      "n": "Modern Love",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Anthology of romantic stories based on the New York Times column."
-    },
-    {
-      "l": "Series",
-      "n": "The Collection",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Drama set in 1947 Paris, where a family rebuilds its fashion house after the war."
-    },
-    {
-      "l": "Movie",
-      "n": "All Good Things",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Crime drama with Ryan Gosling and Kirsten Dunst, based on the real Robert Durst case."
-    },
-    {
-      "l": "Movie",
-      "n": "Strangerland",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Nicole Kidman and Joseph Fiennes. Two teens vanish from a remote Australian outback town."
-    },
-    {
-      "l": "Movie",
-      "n": "Serenity",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Thriller. Matthew McConaughey plays a fishing boat captain whose ex-wife asks him to kill her husband."
-    },
-    {
-      "l": "Movie",
-      "n": "The Return",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "2020 horror and sci-fi. After his father dies, a college student returns to the family home to settle the estate and starts to notice unsettling things."
-    },
-    {
-      "l": "Movie",
-      "n": "Marlowe",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Liam Neeson plays Philip Marlowe, a private detective in 1930s Los Angeles."
-    },
-    {
-      "l": "Movie",
-      "n": "The Visitor",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "2022 horror. Robert and his wife Maia move into her childhood home, where he finds an old portrait of a man who looks just like him, called only 'The Visitor'."
-    },
-    {
-      "l": "Movie",
-      "n": "Memory",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Liam Neeson plays a hitman with Alzheimer's who will not kill a child."
-    },
-    {
-      "l": "Movie",
-      "n": "Chickfight",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "2020 action comedy with Malin Akerman. Anna Wyncomb joins an underground all-female fight club to turn her life around. Rated R."
-    },
-    {
-      "l": "Movie",
-      "n": "The Hunt",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "Horror satire. People wake up in a field and find they are being hunted for sport."
-    },
-    {
-      "l": "Movie",
-      "n": "Summer Camp",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "2024 comedy. Three best friends from sleepaway camp have drifted apart over the years. Heartwarming and nostalgic. PG-13."
-    },
-    {
-      "l": "Movie",
-      "n": "The Black String",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "2021 psychological horror. After a one-night stand, Jonathan (Frankie Muniz) falls ill and believes he is the victim of something sinister. Rated R."
-    },
-    {
-      "l": "Movie",
-      "n": "The Child Remains",
-      "note": "Included with Prime.",
-      "who": "B",
-      "desc": "Horror. A couple at a remote inn find a dark history there."
-    },
-    {
-      "l": "Movie",
-      "n": "A Savannah Haunting",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Horror. A family moves into a Savannah house with a haunted past."
-    },
-    {
-      "l": "Movie",
-      "n": "Lansky",
-      "note": "Included with Prime.",
-      "who": "D",
-      "desc": "Harvey Keitel plays aging mobster Meyer Lansky telling his story to a writer."
-    },
-    {
-      "l": "Movie",
-      "n": "Space Cadet",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Comedy. Emma Roberts plays a bartender who talks her way into astronaut training."
-    },
-    {
-      "l": "Movie",
-      "n": "Upgraded",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Romcom. Camila Mendes plays an intern who gets mistaken for someone important on a work trip."
-    },
-    {
-      "l": "Movie",
-      "n": "What We Did on Our Holiday",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "British comedy-drama. A family trip to Scotland for a birthday goes wrong. With David Tennant."
-    },
-    {
-      "l": "Movie",
-      "n": "I Want You Back",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "Romcom. Charlie Day and Jenny Slate team up to break up their exes' new relationships."
-    },
-    {
-      "l": "Movie",
-      "n": "Accidental Family",
-      "note": "Included with Prime.",
-      "who": "T",
-      "desc": "2023 romcom. A shy, lonely genealogist finds what looks like the perfect family and love, but they mistakenly think she is a long-lost relative."
     }
   ]
 }
