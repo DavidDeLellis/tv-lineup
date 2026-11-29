@@ -22,7 +22,8 @@
     "Disclosure Day",
     "Steps",
     "Superstore",
-    "Sneaky Pete"
+    "Sneaky Pete",
+    "Saturday Night Live"
   ],
   "movies": [
     {
@@ -1187,6 +1188,7 @@
   ],
   "notint": [
     "Superstore",
-    "Sneaky Pete"
+    "Sneaky Pete",
+    "Saturday Night Live"
   ]
 }
