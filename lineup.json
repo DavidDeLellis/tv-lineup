@@ -21,7 +21,8 @@
     "Poker Face",
     "Disclosure Day",
     "Steps",
-    "Superstore"
+    "Superstore",
+    "Sneaky Pete"
   ],
   "movies": [
     {
@@ -1185,6 +1186,7 @@
     }
   ],
   "notint": [
-    "Superstore"
+    "Superstore",
+    "Sneaky Pete"
   ]
 }
