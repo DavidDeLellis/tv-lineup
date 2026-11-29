@@ -20,7 +20,8 @@
     "Anne Rice's Mayfair Witches",
     "Poker Face",
     "Disclosure Day",
-    "Steps"
+    "Steps",
+    "Superstore"
   ],
   "movies": [
     {
@@ -1182,5 +1183,8 @@
       "who": "B",
       "d": "2026-11-29"
     }
+  ],
+  "notint": [
+    "Superstore"
   ]
 }
