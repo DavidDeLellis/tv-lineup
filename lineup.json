@@ -909,7 +909,7 @@
       "n": "New Year's Eve Live: Nashville's Big Bash",
       "s": "PP",
       "note": "Midnight countdown block, runs to 1 AM. Airs on CBS; live on Paramount+ (plan tier unconfirmed).",
-      "desc": "Airs 8/7c on CBS from Nashville; performers include HARDY, Little Big Town and The Red Clay Strays."
+      "desc": "Airs 8\/7c on CBS from Nashville; performers include HARDY, Little Big Town and The Red Clay Strays."
     },
     {
       "d": "2027-01-01",
@@ -1180,6 +1180,12 @@
       "r": "up",
       "who": "D",
       "d": "2026-12-05"
+    },
+    {
+      "n": "Lansky",
+      "r": "up",
+      "who": "D",
+      "d": "2026-12-07"
     }
   ],
   "notint": [
