@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-15",
   "seen": [
     "Smile",
     "Smile 2",
@@ -27,7 +27,9 @@
     "Sesame Street",
     "My Little Pony: Friendship Is Magic",
     "Mayor of Kingstown",
-    "Livestream from Hell"
+    "Livestream from Hell",
+    "In a Holidaze",
+    "Bad Day"
   ],
   "movies": [
     {
@@ -39,28 +41,12 @@
       "desc": "True crime documentary on the Pamela Smart case, the New Hampshire teacher convicted in her husband's murder."
     },
     {
-      "n": "In a Holidaze",
-      "s": "NF",
-      "who": "B",
-      "l": "Coming soon",
-      "note": "Reminder set on Teresa's profile.",
-      "desc": "Christmas film starring Maddie Ziegler, caught in a time loop that keeps repeating the same holiday week."
-    },
-    {
       "n": "Cliff Booth",
       "s": "NF",
       "who": "B",
       "l": "Coming soon",
       "note": "Reminder set on Teresa's profile.",
       "desc": "David Fincher's film The Further Mis-Adventures of Cliff Booth, with Brad Pitt, a follow-up to Once Upon a Time in Hollywood."
-    },
-    {
-      "n": "Bad Day",
-      "s": "NF",
-      "who": "B",
-      "l": "Coming soon",
-      "note": "Reminder set on Teresa's profile.",
-      "desc": "Action comedy starring Cameron Diaz, in which everything goes wrong."
     },
     {
       "n": "The Siege of Jadotville",
@@ -196,16 +182,16 @@
       "n": "Trinity",
       "s": "NF",
       "who": "D",
-      "l": "Tue, Dec 1",
-      "note": "7-episode thriller. Netflix reminder set.",
+      "l": "Streaming now",
+      "note": "7-episode thriller. Streaming since Dec 1.",
       "desc": "Political thriller from the creator of Bodyguard, with Richard Madden and Gugu Mbatha-Raw, about a nuclear crisis. Seven episodes."
     },
     {
       "n": "World War II: Behind Enemy Lines",
       "s": "NF",
       "who": "D",
-      "l": "Wed, Dec 2",
-      "note": "4-episode documentary narrated by Josh Brolin. Netflix reminder set.",
+      "l": "Streaming now",
+      "note": "4-episode documentary narrated by Josh Brolin. Streaming since Dec 2.",
       "desc": "World War II documentary series about missions behind enemy lines."
     },
     {
@@ -923,6 +909,16 @@
       "desc": "The annual New Year's Day parade of floral floats and marching bands in Pasadena."
     },
     {
+      "d": "2027-01-01",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Frisco King",
+      "s": "PP",
+      "dv": true,
+      "note": "New episode. Fridays on Paramount+.",
+      "desc": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia."
+    },
+    {
       "d": "2027-01-02",
       "a": "20:00",
       "z": "21:00",
@@ -931,6 +927,62 @@
       "note": "Teresa's show. New episode streams Fridays at 3 AM ET with Showtime on Paramount+; set here for Saturday night.",
       "ep": "S4 E7",
       "desc": "Final season. As rescue draws closer for the teens, their hoped-for salvation threatens to uncover the darkest secrets, while the adult survivors' lives continue about two decades later."
+    },
+    {
+      "d": "2027-01-07",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Chicago P.D.",
+      "s": "PK",
+      "dv": true,
+      "note": "Returns from the winter break. Airs on NBC the night before; streams on Peacock today.",
+      "desc": "NBC drama following the Intelligence Unit of the Chicago Police Department. (Episode title not checked.)"
+    },
+    {
+      "d": "2027-01-08",
+      "a": "20:00",
+      "z": "21:00",
+      "n": "Sheriff Country",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS). Moves to 9 PM on Feb 12.",
+      "desc": "CBS drama following a firefighter-turned-sheriff's deputy. UNVERIFIED details; episode not checked."
+    },
+    {
+      "d": "2027-01-08",
+      "a": "21:00",
+      "z": "22:00",
+      "n": "Law & Order: SVU",
+      "s": "PK",
+      "note": "Returns from the winter break. Airs on NBC the night before; streams on Peacock today.",
+      "desc": "Long-running NBC drama following the NYPD's Special Victims Unit."
+    },
+    {
+      "d": "2027-01-08",
+      "a": "21:00",
+      "z": "22:00",
+      "n": "Fire Country",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS).",
+      "desc": "CBS drama about a young convict who joins a fire camp program and fights California wildfires with Station 42."
+    },
+    {
+      "d": "2027-01-08",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Law & Order",
+      "s": "PK",
+      "note": "Returns from the winter break. Airs on NBC the night before; streams on Peacock today.",
+      "desc": "Long-running NBC crime drama: detectives investigate in the first half, prosecutors try the case in the second. (Episode title not checked.)"
+    },
+    {
+      "d": "2027-01-08",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Frisco King",
+      "s": "PP",
+      "dv": true,
+      "note": "New episode. Fridays on Paramount+.",
+      "desc": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia."
     },
     {
       "d": "2027-01-09",
@@ -943,6 +995,34 @@
       "desc": "Final season. As rescue draws closer for the teens, their hoped-for salvation threatens to uncover the darkest secrets, while the adult survivors' lives continue about two decades later."
     },
     {
+      "d": "2027-01-14",
+      "a": "20:00",
+      "z": "21:00",
+      "n": "Georgie & Mandy's First Marriage",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS). Two episodes back to back.",
+      "desc": "Sitcom following Georgie and Mandy as newlyweds raising a family in Texas."
+    },
+    {
+      "d": "2027-01-14",
+      "a": "21:00",
+      "z": "22:00",
+      "n": "Elsbeth",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS).",
+      "desc": "Quirky attorney Elsbeth Tascioni helps the NYPD solve murders by noticing what others miss."
+    },
+    {
+      "d": "2027-01-15",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Frisco King",
+      "s": "PP",
+      "dv": true,
+      "note": "New episode. Fridays on Paramount+.",
+      "desc": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia."
+    },
+    {
       "d": "2027-01-16",
       "a": "20:00",
       "z": "21:00",
@@ -951,6 +1031,60 @@
       "note": "Teresa's show. New episode streams Fridays at 3 AM ET with Showtime on Paramount+; set here for Saturday night.",
       "ep": "S4 E9",
       "desc": "Final season. As rescue draws closer for the teens, their hoped-for salvation threatens to uncover the darkest secrets, while the adult survivors' lives continue about two decades later."
+    },
+    {
+      "d": "2027-01-16",
+      "a": "20:00",
+      "z": "20:30",
+      "n": "Happy's Place",
+      "s": "PK",
+      "note": "Returns from the winter break. Airs on NBC the night before; streams on Peacock today.",
+      "desc": "Reba McEntire comedy: Bobbie inherits her late father's tavern and runs it with the half-sister she never knew she had."
+    },
+    {
+      "d": "2027-01-16",
+      "a": "20:30",
+      "z": "21:00",
+      "n": "Newlyweds",
+      "s": "PK",
+      "note": "Returns from the winter break. Airs on NBC the night before; streams on Peacock today.",
+      "desc": "NBC comedy about a newly married couple, with Tea Leoni and Tim Daly."
+    },
+    {
+      "d": "2027-01-17",
+      "a": "20:00",
+      "z": "21:00",
+      "n": "Marshals",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS).",
+      "desc": "Yellowstone spinoff: Kayce Dutton joins an elite U.S. Marshals unit in Montana."
+    },
+    {
+      "d": "2027-01-17",
+      "a": "21:00",
+      "z": "22:00",
+      "n": "Tracker",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS).",
+      "desc": "Lone-wolf survivalist Colter Shaw travels the country as a reward seeker, helping solve mysteries and find missing people."
+    },
+    {
+      "d": "2027-01-17",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Cupertino",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS). New 10 PM time slot.",
+      "desc": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights."
+    },
+    {
+      "d": "2027-01-21",
+      "a": "20:00",
+      "z": "20:30",
+      "n": "Georgie & Mandy's First Marriage",
+      "s": "PP",
+      "note": "Streams on Paramount+ the same night (CBS).",
+      "desc": "Sitcom following Georgie and Mandy as newlyweds raising a family in Texas."
     },
     {
       "d": "2027-01-21",
@@ -963,12 +1097,31 @@
     },
     {
       "d": "2027-01-21",
+      "a": "21:00",
+      "z": "22:00",
+      "n": "Elsbeth",
+      "s": "PP",
+      "note": "Streams on Paramount+ the same night (CBS).",
+      "desc": "Quirky attorney Elsbeth Tascioni helps the NYPD solve murders by noticing what others miss."
+    },
+    {
+      "d": "2027-01-21",
       "a": "22:00",
       "z": "23:00",
       "n": "Matlock",
       "s": "PP",
       "note": "Season 3 premiere. Streams on Paramount+ the same night.",
       "desc": "Kathy Bates plays a sharp senior attorney who joins a top law firm with a secret agenda."
+    },
+    {
+      "d": "2027-01-22",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Frisco King",
+      "s": "PP",
+      "dv": true,
+      "note": "New episode. Fridays on Paramount+.",
+      "desc": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia."
     },
     {
       "d": "2027-01-23",
@@ -988,6 +1141,34 @@
       "s": "PP",
       "note": "New Monday time slot. Double episodes on Mondays and Thursdays.",
       "desc": "A young couple inherits a country estate and discovers it is full of ghosts that only one of them can see and hear."
+    },
+    {
+      "d": "2027-01-25",
+      "a": "20:30",
+      "z": "21:00",
+      "n": "Eternally Yours",
+      "s": "PP",
+      "note": "Returns from the winter break. Streams on Paramount+ the same night (CBS). New Monday 8:30 PM time slot.",
+      "desc": "After 500 years, vampire couple Charles and Liz are stuck in a rut, until the arrival of their daughter's human boyfriend."
+    },
+    {
+      "d": "2027-01-29",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Frisco King",
+      "s": "PP",
+      "dv": true,
+      "note": "Expected season finale if the season is 8 episodes. UNVERIFIED.",
+      "desc": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia."
+    },
+    {
+      "d": "2027-02-02",
+      "a": "22:00",
+      "z": "23:00",
+      "n": "Line of Fire",
+      "s": "PK",
+      "note": "Returns from the fall break. Airs Monday on NBC; streams on Peacock today.",
+      "desc": "NBC crime drama starring Peter Krause."
     }
   ],
   "news": [
@@ -1214,6 +1395,8 @@
     "Saturday Night Live",
     "Sesame Street",
     "My Little Pony: Friendship Is Magic",
-    "Livestream from Hell"
+    "Livestream from Hell",
+    "Steps",
+    "Mayor of Kingstown"
   ]
 }
