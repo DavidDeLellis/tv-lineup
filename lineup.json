@@ -33,6 +33,15 @@
   ],
   "movies": [
     {
+      "n": "Frosty the Snowman",
+      "s": "PP",
+      "who": "B",
+      "l": "Streaming now",
+      "note": "Also airs on Freeform Sunday, Dec. 20 at 9:40 p.m. ET.",
+      "desc": "The original 1969 animated Christmas special about a snowman brought to life by a magic hat.",
+      "link": "https://www.paramountplus.com/movies/video/ALVE01M2GMYD3EERWV1WVYGG7F1GCB/"
+    },
+    {
       "n": "A Deadly Affair: The Pamela Smart Story",
       "s": "NF",
       "who": "B",
