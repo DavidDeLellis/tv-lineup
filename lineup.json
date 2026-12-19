@@ -188,6 +188,14 @@
   ],
   "series": [
     {
+      "n": "Shifting Gears",
+      "s": "NF",
+      "who": "B",
+      "l": "Streaming now",
+      "desc": "Tim Allen and Kat Dennings star in a sitcom about a widowed classic-car shop owner whose daughter and grandkids move back in.",
+      "link": "https://www.netflix.com/title/81975937"
+    },
+    {
       "n": "Trinity",
       "s": "NF",
       "who": "D",
@@ -1267,6 +1275,12 @@
     }
   ],
   "ratings": [
+    {
+      "n": "Shifting Gears",
+      "r": "up",
+      "who": "B",
+      "d": "2026-12-19"
+    },
     {
       "n": "The Good Daughter",
       "r": "up",
